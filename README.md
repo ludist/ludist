@@ -1,6 +1,6 @@
 # Thomas H. Rousse
 
-**J.D., Ph.D.** · Northwestern University
+**J.D., Ph.D. '24** · Northwestern University
 
 I study open licensing, innovation policy, and the law of creative industries. My research uses experimental and computational methods to examine how legal frameworks shape creative production and public understanding of intellectual property.
 
